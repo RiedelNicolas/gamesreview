@@ -1,5 +1,18 @@
 [
   {
+    "id": "zelda-ocarina-of-time",
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "platform": "Nintendo Switch 2",
+    "genre": "Action-Adventure",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocv5r.webp",
+    "artwork": "https://images.igdb.com/igdb/image/upload/t_1080p/ar6knj.webp",
+    "hoursToFinish": 26,
+    "score": 99,
+    "status": "completed",
+    "dateCompleted": "2026-11-30",
+    "featured": true
+  },
+  {
     "id": "metal-gear-solid-4-guns-of-the-patriots",
     "title": "Metal Gear Solid 4: Guns of the Patriots",
     "platform": "Nintendo Switch 2",
@@ -9,8 +22,7 @@
     "hoursToFinish": 25.5,
     "score": 96,
     "status": "completed",
-    "dateCompleted": "2026-10-28",
-    "featured": true
+    "dateCompleted": "2026-10-28"
   },
   {
     "id": "resident-evil-2",
