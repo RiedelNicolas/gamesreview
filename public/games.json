@@ -1,5 +1,18 @@
 [
   {
+    "id": "red-dead-redemption",
+    "title": "Red Dead Redemption",
+    "platform": "Nintendo Switch 2",
+    "genre": "Action-Adventure",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co2lcv.webp",
+    "artwork": "https://images.igdb.com/igdb/image/upload/t_1080p/ar3qmq.webp",
+    "hoursToFinish": 21,
+    "score": 93,
+    "status": "completed",
+    "dateCompleted": "2026-12-28",
+    "featured": true
+  },
+  {
     "id": "zelda-ocarina-of-time",
     "title": "The Legend of Zelda: Ocarina of Time",
     "platform": "Nintendo Switch 2",
@@ -9,8 +22,7 @@
     "hoursToFinish": 26,
     "score": 99,
     "status": "completed",
-    "dateCompleted": "2026-11-30",
-    "featured": true
+    "dateCompleted": "2026-11-30"
   },
   {
     "id": "metal-gear-solid-4-guns-of-the-patriots",
